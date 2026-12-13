@@ -1,0 +1,130 @@
+body {
+  background-color: rgb(5, 94, 64);
+  margin: 0; /* Removes default browser spacing around the edges */
+}
+
+.nav {
+  display: flex; /* Required for align-items and justify-content to work */
+  height: 60px; /* 100% height makes the navbar fill the entire screen */
+  width: 100%;
+  background-color: rgba(45, 186, 191, 0.8); /* Added alpha transparency value (0.8) */
+  position: sticky;
+  top: 0;
+  align-items: center;
+  justify-content: space-around;
+}
+.solar{
+    height: 200px;
+    width: 500px;
+}
+.container{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.solar:hover{
+    border: 2px solid white;
+    transition: 0.3s;
+}
+.hero{
+    font-size: 20px;
+    font-family:Arial, Helvetica, sans-serif;
+    color: white;
+}
+.c{
+    height: 300px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    background-color: black;
+text-align: center;
+}
+.c:hover{
+    border:2px solid white;
+    transition: 0.3s;
+}
+.nav:hover{
+    border: 2px solid black;
+    transition: 0.3s;
+}
+.a{
+height :300px;
+width :100%;
+background-color: black;
+display: flex;
+gap: 20px;
+}
+.a:hover{
+    border: 2px solid white;
+    transition: 0.3s;
+}
+.sun{
+    height: 200px;
+    width: 450px;
+    background-color: yellow;
+}
+.power{
+    height: 200px;
+    width: 450px;
+    background-color: cyan;
+}
+.power:hover{
+    border: 2px solid white;
+    transition: 0.3s;
+}
+.sun:hover{
+    border: 2px solid white;
+    transition: 0.3s;
+}
+.piezo{
+    height: 200px;
+    width: 450px;
+    background-color: blue;;
+}
+.piezo:hover{
+    border: 2px solid white;
+}
+.textA{
+    background-color: #00a9a6;
+}
+.uu{
+    height: 300px;
+    width:300px;
+}
+.co{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.uu:hover{
+    border: 2px solid white;
+    transition: 0.3s;
+}
+.textA:hover{
+    border: 2px solid white;
+    transition: 0.3s;
+}
+.i{
+    background-color: #00a9a6;
+}
+.i:hover{
+    border: 2px solid white;
+    transition: 0.3s;
+}
+.kl{
+    background-color: #00a9a6;
+}
+.kl:hover{
+    border: 2px solid white;
+    transition :0.3s;
+}
+.ll{
+    background-color: #00a9a6;
+    text-align: center;
+    height: 300px;
+    width: 100%;
+}
+.ll:hover{
+    border: 2px solid white;
+}
